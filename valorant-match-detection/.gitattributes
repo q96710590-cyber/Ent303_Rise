@@ -1,0 +1,2 @@
+# Keep the Windows batch file with Windows line endings in every download, including GitHub zips.
+*.bat -text

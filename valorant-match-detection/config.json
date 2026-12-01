@@ -1,0 +1,22 @@
+{
+  "interval_minutes": 30,
+  "stand_seconds": 120,
+  "partial_credit_seconds": 60,
+  "remind_outside_games": true,
+  "game_process_names": ["VALORANT-Win64-Shipping.exe", "VALORANT.exe"],
+  "detector": {
+    "window_s": 10,
+    "enter_kbps": 200,
+    "exit_kbps": 130,
+    "enter_hold_s": 10,
+    "exit_hold_s": 15
+  },
+  "hotkeys": {
+    "im_up": "ctrl+alt+u",
+    "wrong_time": "ctrl+alt+x",
+    "match_end_mark": "ctrl+alt+m",
+    "test_prompt": "ctrl+alt+t",
+    "simulate_toggle": "ctrl+alt+s"
+  },
+  "repeat_chime_s": 0
+}
