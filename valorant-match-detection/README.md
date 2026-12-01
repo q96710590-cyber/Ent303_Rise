@@ -8,7 +8,7 @@ The full plan is in [MVP.md](MVP.md). This page is the test guide for a teammate
 
 ## What we need from you
 
-Derrick's laptop has tested the traffic readings, but his game now crashes, so we need a second PC to finish the game test. You'll:
+Derrick's laptop has tested the traffic readings, but his game has crashed since the latest 无畏契约 update, so we need a second PC to finish the game test. You'll:
 
 1. Install Python and check Rise on your PC (about 15 minutes, no game).
 2. Calibrate it to your PC (about 5 minutes, one match).
@@ -25,7 +25,7 @@ Rise only reads data that Windows already keeps:
 
 It never reads or changes the game's memory, injects code, hooks the keyboard or mouse, captures the screen or audio, or talks to the game. Everything it records stays on your PC, in `logs`, until you send it.
 
-> **Please read:** Derrick's game crashed twice while Rise's calibration step was running. We don't yet know whether Rise caused it. So the steps below go from least to most involved, and if the game crashes or anti-cheat (ACE) shows any warning while Rise is running, **stop and tell Derrick** instead of retrying.
+> **Please read:** Derrick's game crashed twice while Rise's calibration step was running. He thinks the latest 无畏契约 update is to blame: an older version of the game crashed the same way until an update fixed it. That isn't confirmed yet, so the steps below go from least to most involved. If the game crashes or anti-cheat (ACE) shows any warning while Rise is running, **stop and tell Derrick** instead of retrying.
 
 ## 1. Install Python and psutil (once)
 
